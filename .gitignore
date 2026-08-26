@@ -1,0 +1,5 @@
+.venv/*
+.env
+data/*
+passwords/*
+unicode_decoder.py
